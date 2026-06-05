@@ -1,31 +1,31 @@
-method,id,x,y,base_score
-score_top_k,C045,47.7342,63.6895,1.0
-score_top_k,C025,46.2784,65.0805,0.99197
-score_top_k,C044,56.9094,56.8091,0.973704
-score_top_k,C061,40.8574,65.623,0.960312
-score_top_k,C068,42.2495,58.4241,0.957444
-score_top_k,C002,51.4789,67.7559,0.954259
-score_top_k,C019,40.1628,66.0223,0.948509
-score_top_k,C087,55.4919,49.6537,0.932325
-score_top_k,C086,58.6013,51.0502,0.928193
-score_top_k,C033,60.8264,59.276,0.919828
-spatial_diversity_greedy,C045,47.7342,63.6895,1.0
-spatial_diversity_greedy,C044,56.9094,56.8091,0.973704
-spatial_diversity_greedy,C025,46.2784,65.0805,0.99197
-spatial_diversity_greedy,C068,42.2495,58.4241,0.957444
-spatial_diversity_greedy,C061,40.8574,65.623,0.960312
-spatial_diversity_greedy,C002,51.4789,67.7559,0.954259
-spatial_diversity_greedy,C087,55.4919,49.6537,0.932325
-spatial_diversity_greedy,C019,40.1628,66.0223,0.948509
-spatial_diversity_greedy,C086,58.6013,51.0502,0.928193
-spatial_diversity_greedy,C071,62.0419,55.7511,0.91729
-graph_aware_greedy,C045,47.7342,63.6895,1.0
-graph_aware_greedy,C038,65.9461,50.6868,0.837273
-graph_aware_greedy,C061,40.8574,65.623,0.960312
-graph_aware_greedy,C025,46.2784,65.0805,0.99197
-graph_aware_greedy,C050,64.7355,77.9629,0.708194
-graph_aware_greedy,C068,42.2495,58.4241,0.957444
-graph_aware_greedy,C019,40.1628,66.0223,0.948509
-graph_aware_greedy,C086,58.6013,51.0502,0.928193
-graph_aware_greedy,C071,62.0419,55.7511,0.91729
-graph_aware_greedy,C009,37.5461,77.0265,0.816592
+experiment_name,method,id,x,y,base_score,graph_node,distance_mode
+experiment_k_10,score_top_k,C045,47.7342,63.6895,1.0,"(10, 7)",graph_shortest_path
+experiment_k_10,score_top_k,C025,46.2784,65.0805,0.99197,"(10, 7)",graph_shortest_path
+experiment_k_10,score_top_k,C044,56.9094,56.8091,0.973704,"(8, 8)",graph_shortest_path
+experiment_k_10,score_top_k,C061,40.8574,65.623,0.960312,"(10, 6)",graph_shortest_path
+experiment_k_10,score_top_k,C068,42.2495,58.4241,0.957444,"(9, 6)",graph_shortest_path
+experiment_k_10,score_top_k,C002,51.4789,67.7559,0.954259,"(10, 8)",graph_shortest_path
+experiment_k_10,score_top_k,C019,40.1628,66.0223,0.948509,"(10, 6)",graph_shortest_path
+experiment_k_10,score_top_k,C087,55.4919,49.6537,0.932325,"(7, 8)",graph_shortest_path
+experiment_k_10,score_top_k,C086,58.6013,51.0502,0.928193,"(8, 9)",graph_shortest_path
+experiment_k_10,score_top_k,C033,60.8264,59.276,0.919828,"(9, 9)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C045,47.7342,63.6895,1.0,"(10, 7)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C044,56.9094,56.8091,0.973704,"(8, 8)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C025,46.2784,65.0805,0.99197,"(10, 7)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C068,42.2495,58.4241,0.957444,"(9, 6)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C061,40.8574,65.623,0.960312,"(10, 6)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C002,51.4789,67.7559,0.954259,"(10, 8)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C087,55.4919,49.6537,0.932325,"(7, 8)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C019,40.1628,66.0223,0.948509,"(10, 6)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C086,58.6013,51.0502,0.928193,"(8, 9)",graph_shortest_path
+experiment_k_10,spatial_diversity_greedy,C071,62.0419,55.7511,0.91729,"(9, 9)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C045,47.7342,63.6895,1.0,"(10, 7)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C038,65.9461,50.6868,0.837273,"(8, 10)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C061,40.8574,65.623,0.960312,"(10, 6)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C025,46.2784,65.0805,0.99197,"(10, 7)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C050,64.7355,77.9629,0.708194,"(11, 10)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C068,42.2495,58.4241,0.957444,"(9, 6)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C019,40.1628,66.0223,0.948509,"(10, 6)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C086,58.6013,51.0502,0.928193,"(8, 9)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C071,62.0419,55.7511,0.91729,"(9, 9)",graph_shortest_path
+experiment_k_10,graph_aware_greedy,C009,37.5461,77.0265,0.816592,"(12, 5)",graph_shortest_path

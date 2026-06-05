@@ -1,4 +1,4 @@
-method,selected_count,coverage_rate,avg_access_distance,weighted_access_cost,spatial_dispersion,service_redundancy,runtime_seconds
-score_top_k,10,0.486106,19.315485,19.535494,12.69207,4.87931,0.010218
-spatial_diversity_greedy,10,0.479872,19.486517,19.669999,12.92894,4.895652,0.004323
-graph_aware_greedy,10,0.685353,15.58089,15.759366,18.322175,3.310976,0.00525
+experiment_name,method,distance_mode,selected_count,coverage_rate,avg_access_distance,weighted_access_cost,spatial_dispersion,service_redundancy,runtime_seconds
+experiment_k_10,score_top_k,graph_shortest_path,10,0.392086,24.835321,25.00629,12.69207,4.0,0.047945
+experiment_k_10,spatial_diversity_greedy,graph_shortest_path,10,0.392086,24.835321,25.00629,12.92894,4.0,0.053934
+experiment_k_10,graph_aware_greedy,graph_shortest_path,10,0.550261,20.1251,20.316157,18.322175,2.757576,0.043818

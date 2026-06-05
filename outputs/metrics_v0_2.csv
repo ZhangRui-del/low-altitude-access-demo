@@ -1,0 +1,10 @@
+experiment_name,method,distance_mode,selected_count,coverage_rate,avg_access_distance,weighted_access_cost,spatial_dispersion,service_redundancy,runtime_seconds
+experiment_k_8,score_top_k,graph_shortest_path,8,0.360755,26.350011,26.494019,11.287123,3.6,0.044445
+experiment_k_8,spatial_diversity_greedy,graph_shortest_path,8,0.360755,26.350011,26.494019,11.287123,3.6,0.04428
+experiment_k_8,graph_aware_greedy,graph_shortest_path,8,0.458803,21.665679,21.974353,17.2119,2.736842,0.044289
+experiment_k_10,score_top_k,graph_shortest_path,10,0.392086,24.835321,25.00629,12.69207,4.0,0.047945
+experiment_k_10,spatial_diversity_greedy,graph_shortest_path,10,0.392086,24.835321,25.00629,12.92894,4.0,0.053934
+experiment_k_10,graph_aware_greedy,graph_shortest_path,10,0.550261,20.1251,20.316157,18.322175,2.757576,0.043818
+experiment_k_12,score_top_k,graph_shortest_path,12,0.392086,24.835321,25.00629,12.872863,4.520833,0.036765
+experiment_k_12,spatial_diversity_greedy,graph_shortest_path,12,0.392086,24.835321,25.00629,12.872863,4.520833,0.042365
+experiment_k_12,graph_aware_greedy,graph_shortest_path,12,0.566423,19.178806,19.578293,17.590332,3.189781,0.041859
